@@ -1,0 +1,36 @@
+# The Keeler Property
+
+> Wedding and event venue on a private 40-acre country estate in west Jacksonville, Florida: a covered bridge over a pond for ceremonies and a 9,500 sq ft lakeside red barn for receptions of up to 300 guests.
+
+- Address: 17255 Normandy Blvd, Jacksonville, FL 32234
+- Phone: (904) 535-7127
+- Email: info@thekeelerproperty.com
+- Tours: by appointment
+- Google rating: 4.8 (83 reviews)
+- Capacity: up to 300 guests, seated, indoors or outdoors
+- Spaces: covered bridge (ceremony), red barn (reception, 9,500 sq ft), pond, open field, bridal suite with vanity wall and relaxation area
+- Location: about 30 minutes from downtown Jacksonville, off I-10 and I-295; several hotels within 15 minutes
+
+## Pricing (published rates)
+- Venue rental: $3,500–$5,000 per event, varies by day of week and guest count. Includes the covered bridge for the ceremony, the barn for the reception, the bridal suite, a parking attendant and a 1-hour rehearsal.
+- Packages: $1,000–$3,000, varies by guest count. Wooden ceremony benches and wooden tables & chairs.
+- Day-of coordination (optional): $650. Rehearsal and ceremony coordination, vendor logistics, decorating help, clean-up.
+
+## Policies
+- One-third due to reserve the date; balance due 30 days before the event.
+- Wedding hours: Fri & Sat 11 a.m.–11 p.m.; Sun 12 p.m.–10 p.m.
+- Licensed, insured outside vendors welcome; tables, chairs and linens through the venue's preferred vendor.
+- Bring your own caterer or use the preferred list; alcohol permitted, caterers can provide bar service.
+- Amplified music indoors and outdoors. Decorate as you like. Wheelchair accessible.
+
+## Events
+Weddings, ceremonies, elopements, receptions, bridal showers, engagement parties, rehearsal dinners, anniversaries, birthdays, retirements, graduation parties, holiday parties, corporate gatherings.
+
+## Pages
+- [Home](https://rgwebd.github.io/thekeelerproperty/)
+- [The Property](https://rgwebd.github.io/thekeelerproperty/venue.html): covered bridge, pond, red barn, bridal suite, grounds
+- [Weddings](https://rgwebd.github.io/thekeelerproperty/weddings.html): your day, pricing and estimator, coordination
+- [Celebrations](https://rgwebd.github.io/thekeelerproperty/celebrations.html): private and corporate events
+- [Gallery](https://rgwebd.github.io/thekeelerproperty/gallery.html)
+- [FAQ](https://rgwebd.github.io/thekeelerproperty/faq.html)
+- [Contact](https://rgwebd.github.io/thekeelerproperty/contact.html)
